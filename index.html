@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mental Health Awareness & Stress Relief</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f8ff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #2e7d32;
+        }
+
+        .game {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 8px;
+            background: #fafafa;
+        }
+
+        button {
+            padding: 8px 15px;
+            background: #4caf50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #388e3c;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mental Health Awareness</h1>
+    <p>Relax • Refresh • Recharge</p>
+</header>
+
+<section>
+    <h2>🌱 General Mental Health Tips</h2>
+    <ul>
+        <li>Talk about your feelings with trusted people.</li>
+        <li>Take regular breaks and get enough sleep.</li>
+        <li>Eat healthy food and drink enough water.</li>
+        <li>Limit social media and screen time.</li>
+        <li>Ask for help when you feel overwhelmed.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🧘 Stress Relief Tips</h2>
+    <ul>
+        <li>Practice deep breathing for 5 minutes.</li>
+        <li>Listen to calm music or nature sounds.</li>
+        <li>Go for a short walk or do light exercise.</li>
+        <li>Write down your thoughts in a journal.</li>
+        <li>Play relaxing games to refresh your mind.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🎮 Stress-Free Games</h2>
+
+    <!-- Game 1 -->
+    <div class="game">
+        <h3>1. Click the Smile 😊</h3>
+        <p>Click the button to feel happy.</p>
+        <button onclick="playSound('sound1')">😊 Smile</button>
+        <audio id="sound1" src="https://www.soundjay.com/human/sounds/applause-01.mp3"></audio>
+    </div>
+
+    <!-- Game 2 -->
+    <div class="game">
+        <h3>2. Calm Bell 🔔</h3>
+        <p>Click to hear a calming bell sound.</p>
+        <button onclick="playSound('sound2')">Ring Bell</button>
+        <audio id="sound2" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3"></audio>
+    </div>
+
+    <!-- Game 3 -->
+    <div class="game">
+        <h3>3. Nature Sound 🌿</h3>
+        <p>Relax with nature sounds.</p>
+        <button onclick="playSound('sound3')">Play Nature</button>
+        <audio id="sound3" src="https://www.soundjay.com/nature/sounds/rain-01.mp3"></audio>
+    </div>
+
+    <!-- Game 4 -->
+    <div class="game">
+        <h3>4. Laugh Button 😂</h3>
+        <p>Laughter reduces stress.</p>
+        <button onclick="playSound('sound4')">Laugh</button>
+        <audio id="sound4" src="https://www.soundjay.com/human/sounds/laugh-01.mp3"></audio>
+    </div>
+
+    <!-- Game 5 -->
+    <div class="game">
+        <h3>5. Pop the Stress 💥</h3>
+        <p>Click to pop your stress away.</p>
+        <button onclick="playSound('sound5')">Pop</button>
+        <audio id="sound5" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+    </div>
+
+    <!-- Game 6 -->
+    <div class="game">
+        <h3>6. Relaxing Music 🎵</h3>
+        <p>Listen to soft relaxing music.</p>
+        <button onclick="playSound('sound6')">Play Music</button>
+        <audio id="sound6" src="https://www.soundjay.com/misc/sounds/meditation-bell.mp3"></audio>
+    </div>
+
+</section>
+
+<footer>
+    <p>Created by <strong>Sandhya</strong></p>
+    <p>Email: <a href="mailto:sandhya8333@gmail.com" style="color:#90ee90;">
+        sandhya8333@gmail.com</a></p>
+</footer>
+
+<script>
+    function playSound(id) {
+        const audio = document.getElementById(id);
+        audio.currentTime = 0;
+        audio.play();
+    }
+</script>
+
+</body>
+</html>
